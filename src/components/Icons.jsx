@@ -77,63 +77,6 @@ export function MoonIcon({ size = 48, className = '' }) {
   );
 }
 
-export function StarsClusterIcon({ size = 34, className = '' }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 40 40"
-      fill="none"
-      className={className}
-      aria-hidden="true"
-    >
-      <path d="M16 7l1.8 5.2L23 14l-5.2 1.8L16 21l-1.8-5.2L9 14l5.2-1.8L16 7z" fill="currentColor" />
-      <path d="M29 19l1.2 3.3 3.3 1.2-3.3 1.2L29 28l-1.2-3.3-3.3-1.2 3.3-1.2L29 19z" fill="#f4c7d3" />
-      <circle cx="11" cy="29" r="1.5" fill="#fff6ee" opacity="0.85" />
-    </svg>
-  );
-}
-
-export function HorizonIcon({ size = 40, className = '' }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 48 48"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={1.5}
-      strokeLinecap="round"
-      className={className}
-      aria-hidden="true"
-    >
-      <path d="M6 31h36" opacity="0.7" />
-      <path d="M11 36h26" opacity="0.38" />
-      <path d="M15 31a9 9 0 0 1 18 0" />
-      <path d="M24 14v3M14.5 18.5l2 2M33.5 18.5l-2 2" opacity="0.75" />
-    </svg>
-  );
-}
-
-export function InfinityIcon({ size = 40, className = '' }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 48 48"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={1.7}
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-      aria-hidden="true"
-    >
-      <path d="M17.5 18c-3.8 0-6.5 2.6-6.5 6s2.7 6 6.5 6c5.1 0 7.9-12 13-12 3.8 0 6.5 2.6 6.5 6s-2.7 6-6.5 6c-5.1 0-7.9-12-13-12z" />
-    </svg>
-  );
-}
-
 export function MenuIcon({ size = 20 }) {
   return (
     <svg

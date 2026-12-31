@@ -6,43 +6,69 @@ import MusicToggle from './components/MusicToggle';
 import LoveLetterSection from './components/LoveLetterSection';
 import FiveMonthsSection from './components/FiveMonthsSection';
 import RemindersSection from './components/RemindersSection';
-import GallerySection from './components/GallerySection';
 import PromisesSection from './components/PromisesSection';
 import FinalSurpriseSection from './components/FinalSurpriseSection';
 
 export default function App() {
-  const [isOpen, setIsOpen] = useState(false);
+  // 'sealed' -> 'opening' (wax seal breaks, flap lifts, letter slides out) -> 'leaving' (reveal front page)
+  const [introStage, setIntroStage] = useState('sealed');
   const [curtainHidden, setCurtainHidden] = useState(false);
   const [burstSignal, setBurstSignal] = useState(0);
   const [autoPlaySignal, setAutoPlaySignal] = useState(0);
-  const hideTimerRef = useRef(null);
+  const timersRef = useRef([]);
+
+  const clearTimers = () => {
+    timersRef.current.forEach((id) => window.clearTimeout(id));
+    timersRef.current = [];
+  };
+
+  const isRevealed = introStage === 'leaving';
 
   useEffect(() => {
-    document.body.classList.toggle('is-locked', !isOpen);
+    document.body.classList.toggle('is-locked', !isRevealed);
     return () => {
       document.body.classList.remove('is-locked');
-      if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
+      clearTimers();
     };
-  }, [isOpen]);
+  }, [isRevealed]);
 
   const handleOpenSurprise = () => {
-    if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
-    setIsOpen(true);
-    setBurstSignal((prev) => prev + 1);
+    if (introStage !== 'sealed') return;
+    clearTimers();
+
+    const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     setAutoPlaySignal((prev) => prev + 1);
     window.scrollTo({ top: 0, behavior: 'auto' });
 
-    hideTimerRef.current = window.setTimeout(() => {
+    if (prefersReduced) {
+      setIntroStage('leaving');
       setCurtainHidden(true);
-    }, 1050);
+      return;
+    }
+
+    // Step 1: Break wax seal, lift top flap in 3D, slide letter card out
+    setIntroStage('opening');
+    setBurstSignal((prev) => prev + 1);
+
+    // Step 2: Smoothly fade curtain away and unveil the front-page love letter
+    const revealTimer = window.setTimeout(() => {
+      setIntroStage('leaving');
+      setBurstSignal((prev) => prev + 1);
+    }, 1480);
+
+    // Step 3: Unmount curtain once fade completes
+    const unmountTimer = window.setTimeout(() => {
+      setCurtainHidden(true);
+    }, 2400);
+
+    timersRef.current = [revealTimer, unmountTimer];
   };
 
   const handleReplay = () => {
-    if (hideTimerRef.current) window.clearTimeout(hideTimerRef.current);
+    clearTimers();
     setCurtainHidden(false);
-    // Wait one animation frame so the curtain mounts before fading back in
     window.requestAnimationFrame(() => {
-      setIsOpen(false);
+      setIntroStage('sealed');
       window.scrollTo({ top: 0, behavior: 'auto' });
     });
   };
@@ -56,26 +82,25 @@ export default function App() {
       <StarlightCanvas burstSignal={burstSignal} />
 
       <OpeningCurtain
-        isOpen={isOpen}
+        stage={introStage}
         isHidden={curtainHidden}
         onOpen={handleOpenSurprise}
       />
 
-      <Navigation isVisible={isOpen} />
+      <Navigation isVisible={isRevealed} />
 
       <main
-        className={`story-main${isOpen ? ' is-revealed' : ''}`}
-        aria-hidden={!isOpen}
+        className={`story-main${isRevealed ? ' is-revealed' : ''}`}
+        aria-hidden={!isRevealed}
       >
         <LoveLetterSection />
         <FiveMonthsSection />
         <RemindersSection />
-        <GallerySection />
         <PromisesSection />
         <FinalSurpriseSection onWish={handleWish} onReplay={handleReplay} />
       </main>
 
-      <MusicToggle isStoryOpen={isOpen} autoPlaySignal={autoPlaySignal} />
+      <MusicToggle isStoryOpen={isRevealed} autoPlaySignal={autoPlaySignal} />
     </div>
   );
 }

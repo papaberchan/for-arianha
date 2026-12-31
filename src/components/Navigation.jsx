@@ -6,7 +6,6 @@ const NAV_ITEMS = [
   { id: 'letter', label: 'My Letter' },
   { id: 'five-months', label: '5 Months' },
   { id: 'reminders', label: 'Reminders' },
-  { id: 'gallery', label: 'Gallery' },
   { id: 'promises', label: 'Promises' },
   { id: 'always', label: 'Always' },
 ];

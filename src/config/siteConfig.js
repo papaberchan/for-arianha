@@ -2,11 +2,10 @@
  * =========================================================================
  *  FOR ARIANHA — EASY CUSTOMIZATION FILE
  * =========================================================================
- *  Every message, photo slot, promise, and optional song on this website
+ *  Every message, milestone, promise, and optional song on this website
  *  lives right here. Edit the text below, save, and refresh to see updates.
  *
  *  Colors & fonts can be adjusted in: src/styles/theme.css
- *  Photos go inside:                  public/photos/  (e.g. "./photos/us-1.jpg")
  *  Optional song goes inside:         public/music/   (e.g. "./music/our-song.mp3")
  * =========================================================================
  */
@@ -35,11 +34,12 @@ export const siteConfig = {
    */
   opening: {
     eyebrow: 'New Year’s Eve · Five Months of Us',
+    envelopePreview: 'My dearest Arianha ♡',
     heading: 'To my favorite person, Arianha ♡',
     message:
       'Before this year ends, I made something special just for you. A little reminder of how much you mean to me.',
     buttonLabel: 'Open your little surprise ♡',
-    note: 'Take your time reading this, babhiee.',
+    note: 'Tap the wax seal or the button, babhiee.',
   },
 
   /**
@@ -158,76 +158,7 @@ export const siteConfig = {
   },
 
   /**
-   * SECTION 5 — OUR LITTLE LOVE GALLERY
-   * Replace `src: ""` with your photo path inside `public/photos/`
-   * Example: src: "./photos/our-first-photo.jpg"
-   * Leave `src: ""` to show the tasteful placeholder frame.
-   */
-  gallery: {
-    sectionTitle: 'Our Little Love Gallery',
-    sectionSubtitle:
-      'A few frames I saved just for us — ready to be filled with our favorite screenshots, selfies, and the memories still ahead.',
-    placeholderTag: 'A frame saved for us',
-    items: [
-      {
-        id: 'memory-1',
-        src: '',
-        alt: 'A favorite photo of us to be added',
-        caption: 'My favorite smile in the whole world',
-        note: 'A little space saved for my favorite photo of you.',
-        tilt: -1.8,
-        motif: 'heart',
-      },
-      {
-        id: 'memory-2',
-        src: '',
-        alt: 'A late-night video call screenshot to be added',
-        caption: 'Those late-night calls we never wanted to end',
-        note: 'Saved for one of our favorite midnight call moments.',
-        tilt: 1.5,
-        motif: 'moon',
-      },
-      {
-        id: 'memory-3',
-        src: '',
-        alt: 'A funny or candid moment to be added',
-        caption: 'The moment that always makes me laugh',
-        note: 'Saved for the sillier side of us that I adore.',
-        tilt: -1.2,
-        motif: 'sparkles',
-      },
-      {
-        id: 'memory-4',
-        src: '',
-        alt: 'A sweet memory from our first five months',
-        caption: 'Five months of choosing each other',
-        note: 'Saved for a reminder of how far we have come.',
-        tilt: 2.0,
-        motif: 'stars',
-      },
-      {
-        id: 'memory-5',
-        src: '',
-        alt: 'A picture representing our closeness despite distance',
-        caption: 'Miles apart, still my favorite person',
-        note: 'Saved for two skies, one sunset, and one heart.',
-        tilt: -1.6,
-        motif: 'horizon',
-      },
-      {
-        id: 'memory-6',
-        src: '',
-        alt: 'A frame waiting for our next chapter in person',
-        caption: 'Saved for the day we finally take one side by side',
-        note: 'Keeping this frame open until I can hold you close.',
-        tilt: 1.3,
-        motif: 'infinity',
-      },
-    ],
-  },
-
-  /**
-   * SECTION 6 — NEW YEAR PROMISES
+   * SECTION 5 — NEW YEAR PROMISES
    */
   promises: {
     sectionTitle: 'My Promise to You This Year ♡',
