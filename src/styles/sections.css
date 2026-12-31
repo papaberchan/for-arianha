@@ -1,0 +1,990 @@
+/* =========================================================================
+   STORY SECTIONS — Letter, Distance Motif, 5 Months, Reminders,
+   Gallery, Promises, and Final Midnight Surprise
+   ========================================================================= */
+
+/* -------------------------------------------------------------------------
+   SECTION 2: MAIN NEW YEAR'S LOVE LETTER (Warm tactile cream stationery)
+   ------------------------------------------------------------------------- */
+.letter-section {
+  padding-top: clamp(3rem, 7vw, 5.25rem);
+}
+
+.letter-hero {
+  text-align: center;
+  margin-bottom: clamp(2.25rem, 5vw, 3.25rem);
+}
+
+.letter-chapter-tag {
+  margin: 0 0 0.7rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  opacity: 0.88;
+}
+
+.letter-headline {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.45rem, 7vw, 4.15rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-cream);
+  text-wrap: balance;
+}
+
+.letter-subdate {
+  margin: 0.9rem 0 0;
+  font-family: var(--font-hand);
+  font-size: clamp(1.35rem, 3vw, 1.65rem);
+  color: var(--rose-blush);
+}
+
+/* Tactile vellum letter sheet */
+.letter-sheet {
+  position: relative;
+  padding: clamp(2.4rem, 6vw, 4.25rem) clamp(1.5rem, 5.5vw, 3.6rem);
+  border-radius: var(--radius-md);
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0px,
+      transparent 35px,
+      var(--paper-rule) 36px
+    ),
+    linear-gradient(165deg, var(--paper-light) 0%, var(--paper-cream) 65%, var(--paper-edge) 100%);
+  color: var(--paper-ink);
+  box-shadow:
+    0 28px 75px rgba(8, 2, 6, 0.56),
+    0 6px 18px rgba(8, 2, 6, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.letter-seal-top {
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--paper-light);
+  background: radial-gradient(circle at 30% 30%, #b44a69 0%, #7d2842 75%, #5c192f 100%);
+  box-shadow:
+    0 6px 16px rgba(15, 4, 9, 0.42),
+    0 0 0 4px rgba(255, 250, 244, 0.85),
+    inset 0 1px 2px rgba(255, 255, 255, 0.38);
+}
+
+.letter-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 1px solid rgba(107, 69, 83, 0.16);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--paper-ink-soft);
+}
+
+.letter-salutation {
+  margin: 0 0 1.35rem;
+  font-family: var(--font-hand);
+  font-size: clamp(1.85rem, 4.4vw, 2.3rem);
+  font-weight: 600;
+  color: var(--rose-deep);
+  line-height: 1.2;
+}
+
+.letter-body p {
+  margin: 0 0 1.3rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.13rem, 2.2vw, 1.27rem);
+  line-height: 1.78;
+  color: var(--paper-ink);
+  font-weight: 400;
+}
+
+/* Highlighted personal dedication paragraph inside the letter */
+.letter-quote {
+  position: relative;
+  margin: 2rem 0;
+  padding: 1.5rem 1.5rem 1.5rem 1.75rem;
+  border-left: 3px solid var(--rose-deep);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: rgba(150, 57, 86, 0.06);
+}
+
+.letter-quote p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.16rem, 2.3vw, 1.31rem);
+  line-height: 1.74;
+  color: #4a1c2e;
+}
+
+.letter-ending-line {
+  margin: 1.9rem 0 1.65rem;
+  padding-top: 1.35rem;
+  border-top: 1px dashed rgba(107, 69, 83, 0.22);
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: clamp(1.18rem, 2.35vw, 1.33rem);
+  line-height: 1.68;
+  color: #4a1c2e;
+}
+
+.letter-signature {
+  margin-top: 1.6rem;
+  text-align: right;
+}
+
+.letter-signature-prefix {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--paper-ink-soft);
+}
+
+.letter-signature-name {
+  display: block;
+  margin-top: 0.15rem;
+  font-family: var(--font-hand);
+  font-size: clamp(1.95rem, 4.5vw, 2.45rem);
+  font-weight: 600;
+  color: var(--rose-deep);
+  line-height: 1.15;
+}
+
+/* -------------------------------------------------------------------------
+   MINIMAL LDR DISTANCE MOTIF ("Different places, same heart")
+   ------------------------------------------------------------------------- */
+.distance-motif {
+  margin: clamp(3.2rem, 7vw, 4.5rem) auto 0;
+  max-width: 34rem;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+}
+
+.distance-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.distance-point {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.distance-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--rose-blush);
+  box-shadow: 0 0 0 5px rgba(244, 199, 211, 0.15), 0 0 18px rgba(244, 199, 211, 0.45);
+  animation: pulse-soft 3.6s ease-in-out infinite;
+}
+
+.distance-dot.is-gold {
+  background: var(--gold-soft);
+  box-shadow: 0 0 0 5px rgba(239, 208, 166, 0.15), 0 0 18px rgba(239, 208, 166, 0.4);
+  animation-delay: 1.8s;
+}
+
+.distance-place {
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.distance-arc {
+  flex: 1;
+  position: relative;
+  height: 44px;
+  margin-top: -18px;
+}
+
+.distance-arc svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.distance-caption {
+  margin: 0;
+  font-family: var(--font-hand);
+  font-size: clamp(1.22rem, 2.8vw, 1.45rem);
+  color: var(--rose-blush);
+  opacity: 0.92;
+}
+
+/* -------------------------------------------------------------------------
+   SECTION 3: FIVE MONTHS OF US — Romantic Vertical Timeline
+   ------------------------------------------------------------------------- */
+.timeline {
+  position: relative;
+  display: grid;
+  gap: clamp(1.5rem, 3.5vw, 2.3rem);
+  padding-left: 2.35rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  left: 0.8rem;
+  width: 1px;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(244, 199, 211, 0.42) 10%,
+    rgba(239, 208, 166, 0.38) 90%,
+    transparent
+  );
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-node {
+  position: absolute;
+  top: 1.55rem;
+  left: -2.02rem;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #2b111f;
+  border: 1px solid rgba(244, 199, 211, 0.45);
+  color: var(--gold-soft);
+  box-shadow: 0 0 18px rgba(244, 199, 211, 0.22);
+  transition: transform 0.35s var(--ease-spring), background-color 0.35s ease;
+}
+
+.timeline-card {
+  position: relative;
+  padding: clamp(1.4rem, 3.5vw, 2rem);
+  border-radius: var(--radius-md);
+  background: linear-gradient(160deg, rgba(54, 21, 36, 0.62) 0%, rgba(28, 12, 21, 0.72) 100%);
+  border: 1px solid var(--border-hairline);
+  box-shadow:
+    0 18px 42px rgba(8, 2, 6, 0.38),
+    inset 0 1px 0 rgba(253, 246, 239, 0.06);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition:
+    transform 0.4s var(--ease-soft),
+    border-color 0.4s var(--ease-soft),
+    background-color 0.4s var(--ease-soft);
+}
+
+.timeline-item:hover .timeline-card,
+.timeline-item:focus-within .timeline-card {
+  transform: translateY(-4px);
+  border-color: rgba(244, 199, 211, 0.34);
+}
+
+.timeline-item:hover .timeline-node {
+  transform: scale(1.14);
+  background: #5c1f35;
+}
+
+.timeline-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
+}
+
+.timeline-month {
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+
+.timeline-roman {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--rose-blush);
+  opacity: 0.8;
+}
+
+.timeline-title {
+  margin: 0 0 0.7rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.42rem, 2.8vw, 1.72rem);
+  line-height: 1.24;
+  color: var(--text-cream);
+}
+
+.timeline-message {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.timeline-whisper {
+  margin: 1rem 0 0;
+  padding-top: 0.8rem;
+  border-top: 1px dashed rgba(244, 199, 211, 0.14);
+  font-family: var(--font-hand);
+  font-size: 1.24rem;
+  color: var(--rose-blush);
+}
+
+/* Alternating two-column layout on wider screens */
+@media (min-width: 820px) {
+  .timeline {
+    padding-left: 0;
+    gap: 2.1rem;
+  }
+
+  .timeline::before {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .timeline-item {
+    width: calc(50% - 2.35rem);
+  }
+
+  .timeline-item:nth-child(odd) {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .timeline-item:nth-child(even) {
+    justify-self: end;
+    text-align: left;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-node {
+    left: auto;
+    right: calc(-2.35rem - 14px);
+  }
+
+  .timeline-item:nth-child(even) .timeline-node {
+    left: calc(-2.35rem - 14px);
+  }
+}
+
+/* -------------------------------------------------------------------------
+   SECTION 4: INTERACTIVE REMINDERS ("Click if you need a reminder")
+   ------------------------------------------------------------------------- */
+.reminders-card {
+  position: relative;
+  text-align: center;
+  padding: clamp(2.25rem, 6vw, 3.75rem) clamp(1.35rem, 5vw, 3rem);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 0%, rgba(150, 57, 86, 0.24), transparent 72%),
+    linear-gradient(180deg, rgba(46, 19, 32, 0.68) 0%, rgba(25, 11, 19, 0.82) 100%);
+  border: 1px solid var(--border-warm);
+  box-shadow:
+    0 24px 62px rgba(8, 2, 6, 0.48),
+    inset 0 1px 0 rgba(253, 246, 239, 0.08);
+  overflow: hidden;
+}
+
+.reminder-stage {
+  position: relative;
+  min-height: clamp(8.75rem, 22vw, 10.5rem);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 1.9rem;
+  max-width: 34rem;
+  padding: 1.5rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 247, 240, 0.045);
+  border: 1px dashed rgba(244, 199, 211, 0.22);
+}
+
+.reminder-note {
+  animation: note-enter 0.55s var(--ease-soft) both;
+}
+
+.reminder-note-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.42rem, 3.6vw, 1.92rem);
+  line-height: 1.38;
+  color: var(--text-cream);
+  text-wrap: balance;
+}
+
+.reminder-placeholder {
+  margin: 0;
+  font-family: var(--font-hand);
+  font-size: clamp(1.38rem, 3.2vw, 1.68rem);
+  color: var(--rose-blush);
+  opacity: 0.86;
+}
+
+.reminder-note-meta {
+  margin: 0.85rem 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+  opacity: 0.82;
+}
+
+.reminder-btn-wrap {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.reminder-btn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 54px;
+  padding: 0.95rem 1.95rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(255, 246, 239, 0.26);
+  background: linear-gradient(135deg, #d17992 0%, #9b3c58 55%, #75253e 100%);
+  color: var(--text-cream);
+  font-size: clamp(0.92rem, 2.2vw, 0.98rem);
+  font-weight: 500;
+  box-shadow:
+    0 12px 30px rgba(138, 48, 76, 0.42),
+    inset 0 1px 0 rgba(255, 250, 244, 0.28);
+  transition:
+    transform 0.28s var(--ease-spring),
+    box-shadow 0.28s var(--ease-soft),
+    filter 0.28s ease;
+}
+
+.reminder-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow:
+    0 16px 36px rgba(168, 63, 94, 0.5),
+    inset 0 1px 0 rgba(255, 250, 244, 0.4);
+  filter: brightness(1.06);
+}
+
+.reminder-btn:active {
+  transform: scale(0.97);
+}
+
+.burst-layer {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.burst-heart {
+  position: absolute;
+  left: -8px;
+  top: -8px;
+  color: var(--rose-blush);
+  font-size: 1rem;
+  animation: heart-burst 1.05s var(--ease-soft) forwards;
+}
+
+.burst-heart.is-gold {
+  color: var(--gold-soft);
+}
+
+.reminder-counter {
+  margin: 1.2rem 0 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* -------------------------------------------------------------------------
+   SECTION 5: OUR LITTLE LOVE GALLERY (Polaroid / Archival Matte Frames)
+   ------------------------------------------------------------------------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.15rem);
+}
+
+@media (min-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.polaroid-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  text-align: left;
+  padding: 0.85rem 0.85rem 1.2rem;
+  border: 1px solid rgba(255, 246, 239, 0.45);
+  border-radius: 14px;
+  background: linear-gradient(170deg, #fffaf4 0%, #f5e7dc 100%);
+  color: var(--paper-ink);
+  box-shadow:
+    0 18px 40px rgba(8, 2, 6, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  transition:
+    transform 0.45s var(--ease-spring),
+    box-shadow 0.45s var(--ease-soft);
+}
+
+@media (min-width: 820px) {
+  .polaroid-card {
+    transform: rotate(var(--card-tilt, 0deg));
+  }
+}
+
+.polaroid-card:hover,
+.polaroid-card:focus-visible {
+  transform: translateY(-6px) rotate(0deg) scale(1.015);
+  box-shadow:
+    0 24px 52px rgba(8, 2, 6, 0.56),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.polaroid-frame {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  border-radius: 9px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 30% 24%, rgba(244, 199, 211, 0.2), transparent 55%),
+    radial-gradient(circle at 75% 78%, rgba(239, 208, 166, 0.16), transparent 55%),
+    linear-gradient(155deg, #321524 0%, #1d0c15 60%, #441a2d 100%);
+}
+
+.polaroid-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-soft);
+}
+
+.polaroid-card:hover .polaroid-img {
+  transform: scale(1.04);
+}
+
+/* Tasteful editorial placeholder (no fake couple photos) */
+.polaroid-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--rose-blush);
+}
+
+.polaroid-placeholder-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 7px;
+  border: 1px dashed rgba(244, 199, 211, 0.28);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+
+.polaroid-motif-icon {
+  color: var(--gold-soft);
+  opacity: 0.88;
+}
+
+.polaroid-placeholder-label {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--text-cream);
+  opacity: 0.9;
+}
+
+.polaroid-placeholder-sub {
+  font-size: 0.72rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  opacity: 0.85;
+}
+
+.polaroid-caption {
+  margin: 0.95rem 0.2rem 0;
+  font-family: var(--font-hand);
+  font-size: 1.38rem;
+  font-weight: 600;
+  line-height: 1.22;
+  color: var(--paper-ink);
+  text-align: center;
+}
+
+.polaroid-index {
+  margin: 0.3rem 0 0;
+  text-align: center;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--paper-ink-soft);
+  opacity: 0.75;
+}
+
+/* Gallery lightbox modal */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 1.25rem;
+  overflow-y: auto;
+  background: rgba(12, 4, 8, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  animation: note-enter 0.25s var(--ease-soft) both;
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: min(100%, 28rem);
+  padding: 1rem 1rem 1.45rem;
+  border-radius: 18px;
+  background: linear-gradient(170deg, #fffaf4 0%, #f5e7dc 100%);
+  color: var(--paper-ink);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 246, 239, 0.45);
+  background: #3d1728;
+  color: var(--text-cream);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.lightbox-close:hover {
+  transform: scale(1.08);
+  background: #61243f;
+}
+
+.lightbox-media {
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  border-radius: 11px;
+  overflow: hidden;
+  background: linear-gradient(155deg, #321524 0%, #1d0c15 60%, #441a2d 100%);
+}
+
+.lightbox-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lightbox-caption {
+  margin: 1rem 0 0.35rem;
+  font-family: var(--font-hand);
+  font-size: 1.58rem;
+  font-weight: 600;
+  color: var(--paper-ink);
+  text-align: center;
+  line-height: 1.25;
+}
+
+.lightbox-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--paper-ink-soft);
+  text-align: center;
+}
+
+/* -------------------------------------------------------------------------
+   SECTION 6: NEW YEAR PROMISES
+   ------------------------------------------------------------------------- */
+.promises-list {
+  display: grid;
+  gap: 0.95rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.promise-btn {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(0.95rem, 3vw, 1.45rem);
+  padding: clamp(1.2rem, 3vw, 1.55rem) clamp(1.15rem, 3vw, 1.65rem);
+  text-align: left;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(244, 199, 211, 0.14);
+  background: linear-gradient(125deg, rgba(50, 20, 34, 0.56) 0%, rgba(25, 11, 19, 0.68) 100%);
+  color: var(--text-cream);
+  box-shadow: 0 12px 30px rgba(8, 2, 6, 0.28);
+  transition:
+    transform 0.32s var(--ease-soft),
+    border-color 0.32s var(--ease-soft),
+    background-color 0.32s var(--ease-soft),
+    box-shadow 0.32s var(--ease-soft);
+}
+
+.promise-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(244, 199, 211, 0.32);
+}
+
+.promise-btn.is-kept {
+  border-color: rgba(239, 208, 166, 0.48);
+  background: linear-gradient(125deg, rgba(84, 30, 50, 0.72) 0%, rgba(36, 15, 27, 0.82) 100%);
+  box-shadow:
+    0 14px 36px rgba(138, 48, 76, 0.22),
+    inset 0 1px 0 rgba(239, 208, 166, 0.16);
+}
+
+.promise-roman {
+  flex-shrink: 0;
+  width: 2.25rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.35;
+  color: var(--gold-soft);
+  opacity: 0.9;
+}
+
+.promise-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.promise-text {
+  display: block;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.2rem, 2.5vw, 1.44rem);
+  line-height: 1.32;
+  color: var(--text-cream);
+}
+
+.promise-sub {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--text-muted);
+}
+
+.promise-seal {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(244, 199, 211, 0.22);
+  color: rgba(244, 199, 211, 0.48);
+  background: rgba(244, 199, 211, 0.05);
+  transition: all 0.35s var(--ease-spring);
+}
+
+.promise-btn.is-kept .promise-seal {
+  color: var(--gold-soft);
+  border-color: rgba(239, 208, 166, 0.55);
+  background: rgba(239, 208, 166, 0.14);
+  transform: scale(1.08);
+  box-shadow: 0 0 18px rgba(239, 208, 166, 0.3);
+}
+
+.promises-footer {
+  margin: 1.65rem 0 0;
+  text-align: center;
+  font-family: var(--font-hand);
+  font-size: 1.32rem;
+  color: var(--rose-blush);
+  opacity: 0.9;
+}
+
+/* -------------------------------------------------------------------------
+   SECTION 7: FINAL MIDNIGHT SURPRISE
+   ------------------------------------------------------------------------- */
+.finale-section {
+  position: relative;
+  padding-block: clamp(5.5rem, 13vw, 9.5rem) clamp(4.5rem, 9vw, 6.5rem);
+  text-align: center;
+  background:
+    radial-gradient(ellipse 85% 65% at 50% 60%, rgba(124, 38, 66, 0.35), transparent 68%),
+    radial-gradient(circle at 50% 24%, rgba(239, 208, 166, 0.12), transparent 36%),
+    linear-gradient(180deg, transparent 0%, rgba(15, 6, 11, 0.72) 28%, #0e050a 100%);
+  border-top: 1px solid rgba(244, 199, 211, 0.08);
+  overflow: hidden;
+}
+
+.finale-moon-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  color: var(--gold-soft);
+  animation: gentle-float 8s ease-in-out infinite;
+}
+
+.finale-moon-glow {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(239, 208, 166, 0.24) 0%, transparent 68%);
+  pointer-events: none;
+}
+
+.finale-headline {
+  margin: 0 auto;
+  max-width: 42rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 5.4vw, 3.25rem);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--text-cream);
+  text-wrap: balance;
+}
+
+.finale-thankyou {
+  margin: 1.65rem auto 0;
+  max-width: 34rem;
+  font-size: clamp(1rem, 2.2vw, 1.14rem);
+  line-height: 1.72;
+  color: var(--text-soft);
+}
+
+.finale-divider {
+  width: 68px;
+  height: 1px;
+  margin: 2.2rem auto;
+  background: linear-gradient(90deg, transparent, rgba(244, 199, 211, 0.55), transparent);
+}
+
+.finale-signoff {
+  margin: 0;
+  font-family: var(--font-hand);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.26;
+  color: var(--rose-blush);
+  white-space: pre-line;
+}
+
+.finale-actions {
+  margin-top: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.finale-wish-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.88rem 1.8rem;
+  min-height: 48px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(239, 208, 166, 0.4);
+  background: rgba(239, 208, 166, 0.1);
+  color: var(--text-cream);
+  font-size: 0.94rem;
+  font-weight: 500;
+  transition: transform 0.28s var(--ease-spring), background-color 0.28s ease, border-color 0.28s ease;
+}
+
+.finale-wish-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(239, 208, 166, 0.18);
+  border-color: rgba(239, 208, 166, 0.65);
+}
+
+.finale-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.35rem;
+  margin-top: 0.35rem;
+}
+
+.finale-text-link {
+  background: none;
+  border: none;
+  padding: 0.35rem 0.2rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(244, 199, 211, 0.28);
+  text-underline-offset: 4px;
+  transition: color 0.25s ease, text-decoration-color 0.25s ease;
+}
+
+.finale-text-link:hover {
+  color: var(--text-cream);
+  text-decoration-color: var(--rose-blush);
+}
+
+.site-footer-note {
+  margin-top: 3.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--text-subtle);
+}
